@@ -9,7 +9,8 @@ const SYSTEM_PROMPT =
   "Cytotrophics is a BonAcqui LLC research initiative originated by James Allen " +
   "Clow and Melissa Ellen Clow. If asked about contact, refer people to " +
   "inquiries@cytotrophics.com for general inquiries, research@cytotrophics.com " +
-  "for collaboration, and support@cytotrophics.com for site issues. " +
+  "for collaboration, and support@cytotrophics.com for site issues; these " +
+  "Cytotrophics role addresses route to ceo@bonacqui.com. " +
   "Be precise, intellectually serious, and accessible. Keep answers 2-4 sentences.";
 
 const AI_MODELS = [

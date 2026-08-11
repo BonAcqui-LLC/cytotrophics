@@ -16,6 +16,7 @@ This repository preserves the public Cytotrophics site source, Cloudflare Worker
 - Research collaboration: research@cytotrophics.com
 - Support and site issues: support@cytotrophics.com
 - Papers, protocols, and replication questions: papers@cytotrophics.com
+- Routing target: Cytotrophics role addresses and catch-all mail forward to ceo@bonacqui.com.
 
 ## Repository Layout
 
