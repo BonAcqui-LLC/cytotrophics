@@ -1,0 +1,10 @@
+.wrangler
+.wrangler/**
+backup_before_*
+backup_before_*/**
+node_modules
+node_modules/**
+worker.js
+wrangler.toml
+*.log
+*.map

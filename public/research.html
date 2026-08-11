@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research Documentation · Cytotrophics</title>
+  <meta name="description" content="Technical documentation for the Cytotrophics research track: evidence base, phenotyping protocols, excreta analysis layers, and collaboration framework.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+
+<nav>
+  <div class="nav-inner">
+    <a class="site-name" href="index.html">Cytotrophics<span>.</span></a>
+    <a href="pyrolysis.html">Pyrolysis</a>
+    <a href="cytotrophics.html">Framework</a>
+    <a href="excreta.html">Excreta Diagnostics</a>
+    <a href="becs.html">BECS</a>
+    <a href="axiomatic-annihilation.html">Axiomatic Annihilation</a>
+    <a href="research.html" class="active">Research</a>
+    <a href="missing-transfer.html">The Missing Transfer</a>
+    <a href="expressions.html">Expressions</a>
+    <a href="milk-signal.html">Milk Signal</a>
+  </div>
+</nav>
+
+<main id="content">
+
+<article class="article-body">
+
+  <div class="article-meta">
+    <span class="tag" style="color:var(--blue)">Research Track</span>
+    <span>Technical Documentation</span>
+    <span>For scientists, clinicians, and laboratory partners</span>
+  </div>
+
+  <h1>Research Documentation</h1>
+  <p class="subtitle">Technical specifications, evidence base, and collaboration framework for scientists, clinicians, and laboratory partners engaging with the Cytotrophics program.</p>
+
+  <div class="callout callout-blue">
+    <div class="callout-label">Two tracks</div>
+    <p>This site runs two parallel tracks. The public track makes the core argument accessible to anyone without specialist credentials. This research track provides the technical framework, peer-reviewed evidence base, and working documentation for the scientific and clinical community. The argument is the same in both tracks. The depth differs.</p>
+  </div>
+
+  <h2 id="evidence">Evidence Base: Bomb Calorimetry Inadequacies</h2>
+
+  <p>The following represents the category structure of the peer-reviewed evidence documenting the inadequacies of bomb calorimetry as a measurement tool for human metabolism. This is an active and expanding bibliography.</p>
+
+  <h3>Digestibility and Whole Food Matrix Effects</h3>
+  <p>Multiple controlled studies demonstrate systematic differences between caloric values predicted by bomb calorimetry and actual energy available to human subjects. The nut studies (Baer et al., 2012; Novotny et al., 2012; Gebauer et al., 2016) are the most thoroughly documented: whole almonds, walnuts, and pistachios consistently yield 20–32% fewer usable calories than Atwater values predict, due to intact cell wall barriers that resist human enzymatic digestion. This is not a measurement error. It is a demonstration that the measurement tool is wrong for the purpose.</p>
+
+  <h3>Individual Variation in Energy Extraction</h3>
+  <p>Studies using doubly labeled water (the gold standard for total energy expenditure) consistently document 30–50% inter-individual variation in energy extraction from identical diets under controlled conditions. This variation is not explainable by measurement error, compliance differences, or genetic outliers — it represents normal biological range. A measurement system that ignores normal biological range is not a valid measurement system for individual prescription.</p>
+
+  <h3>The Thermic Effect of Food</h3>
+  <p>The thermic effect of protein (25–30% of caloric value), carbohydrate (5–10%), and fat (2–3%) is well-documented and has been for decades. The failure to incorporate these known values into standard caloric labeling is not a scientific limitation — it is a policy choice that prioritizes label simplicity over accuracy. The caloric system knowingly presents inaccurate numbers.</p>
+
+  <h3>Gut Microbiome and Energy Metabolism</h3>
+  <p>The relationship between gut microbiome composition and energy extraction efficiency is an active and rapidly expanding research field. Key findings: (1) Bacteroidetes-dominant versus Firmicutes-dominant microbiomes show measurable differences in SCFA production and energy harvest; (2) germ-free mouse models demonstrate dramatically different adiposity outcomes on identical diets compared to conventionally colonized mice; (3) human microbiome transplant studies show metabolic phenotype transfer. The microbiome is not a footnote to energy metabolism — it is a central variable that the caloric system does not model.</p>
+
+  <h3>Dietary Fiber Miscategorization</h3>
+  <p>The 4 kcal/gram assignment to fiber (matching carbohydrates) reflects bomb calorimetry combustion values, not human metabolic availability. Human small intestine absorbs negligible fiber directly. Colonic bacteria ferment soluble fiber into SCFAs (acetate, propionate, butyrate), of which humans absorb approximately 1.5–2.5 kcal/gram depending on microbiome composition — not 4. The label is wrong by approximately a factor of two in the worst case, consistently, for a macronutrient category that constitutes a significant portion of total dietary intake in high-fiber diets.</p>
+
+  <h2 id="phenotyping">Phenotyping Protocols</h2>
+
+  <p>The Cytotrophics PT system requires standardized measurement protocols for each phenotyping dimension. The following specifications represent current working protocol; all are subject to refinement through the Excreta Diagnostics validation loop.</p>
+
+  <h3>PT-1: Digestive Efficiency Assessment</h3>
+  <ul>
+    <li><strong>Salivary amylase activity:</strong> Standard salivary amylase assay (spectrophotometric, starch-iodine method); copy number variation via qPCR for AMY1 gene</li>
+    <li><strong>Pancreatic elastase:</strong> Fecal elastase ELISA (already clinically validated, reference ranges established)</li>
+    <li><strong>Fat absorption coefficient:</strong> 72-hour fecal fat collection during controlled dietary intake; gravimetric analysis</li>
+    <li><strong>Whole food matrix test:</strong> Controlled almond challenge (50g whole vs. 50g blanched, ground); urinary nitrogen and fecal fat comparison over 48-hour period</li>
+  </ul>
+
+  <h3>PT-2: Microbiome Functional Phenotype</h3>
+  <ul>
+    <li><strong>Compositional profiling:</strong> 16S rRNA sequencing (V3-V4 region, minimum 50,000 reads); OTU clustering at 97% similarity</li>
+    <li><strong>Functional profiling:</strong> Shotgun metagenomics for pathway abundance; PICRUSt2 for functional prediction where shotgun not available</li>
+    <li><strong>SCFA quantification:</strong> Fecal SCFA profile via GC-FID (acetate, propionate, butyrate, isobutyrate, valerate, isovalerate); express as molar ratios and absolute concentrations</li>
+    <li><strong>TMAO production:</strong> Plasma TMAO following 300mg L-carnitine challenge; fecal TMA measurement</li>
+  </ul>
+
+  <h3>PT-3 through PT-7</h3>
+  <p>Full protocols for insulin sensitivity phenotyping (mixed-meal tolerance test, HOMA-IR, continuous glucose monitoring analysis), fat metabolism variant characterization (lipoprotein electrophoresis, apoE genotyping, bile acid panel), micronutrient absorption profiling (mineral balance studies, isotopic labeling where appropriate), inflammatory baseline assessment (fecal calprotectin, plasma cytokine panel, food challenge protocols), and circadian metabolic phenotyping (cortisol awakening response, glucose tolerance by time of day, dim light melatonin onset) are available in the working protocol document.</p>
+
+  <h2 id="excreta">Excreta Analysis Layers — Technical Specifications</h2>
+
+  <p>The ten-layer Excreta Diagnostics analysis framework, with technology specifications for each layer:</p>
+
+  <table class="evidence-table">
+    <thead>
+      <tr>
+        <th>Layer</th>
+        <th>Primary Technology</th>
+        <th>Current Clinical Availability</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1. Unabsorbed components</td>
+        <td>LC-MS/MS, GC-MS, microscopy, NIR spectroscopy</td>
+        <td>Partial (fat coefficient, elastase available clinically)</td>
+      </tr>
+      <tr>
+        <td>2. Microbial metabolites</td>
+        <td>GC-FID (SCFA), LC-MS/MS (bile acids, TMAO), metabolomics</td>
+        <td>Limited (select markers available commercially)</td>
+      </tr>
+      <tr>
+        <td>3. Host-derived markers</td>
+        <td>ELISA, proteomics, immunoassays, bile pigment spectrophotometry</td>
+        <td>Partial (calprotectin, elastase, occult blood clinically available)</td>
+      </tr>
+      <tr>
+        <td>4. Inflammatory markers</td>
+        <td>ELISA, multiplex immunoassay, LC-MS/MS proteomics</td>
+        <td>Yes — calprotectin, lactoferrin available clinically</td>
+      </tr>
+      <tr>
+        <td>5. Microbial composition</td>
+        <td>16S rRNA sequencing, ITS sequencing, shotgun metagenomics</td>
+        <td>Yes — commercially available (Viome, Genova, etc.)</td>
+      </tr>
+      <tr>
+        <td>6. Environmental toxins</td>
+        <td>ICP-MS (metals), LC-MS/MS (pesticides, PFAS, plasticizers)</td>
+        <td>Limited (available via specialty labs, not routine)</td>
+      </tr>
+      <tr>
+        <td>7. Physical properties</td>
+        <td>Gravimetry, rheometry, spectrophotometry, image analysis</td>
+        <td>Very limited (transit time markers not routine)</td>
+      </tr>
+      <tr>
+        <td>8. Genetic material</td>
+        <td>qPCR, next-gen sequencing, bisulfite sequencing for methylation</td>
+        <td>Yes — Cologuard FDA-approved; commercial cancer screening</td>
+      </tr>
+      <tr>
+        <td>9. Metabolomic fingerprint</td>
+        <td>Untargeted LC-MS/MS, GC-MS, NMR spectroscopy</td>
+        <td>Research setting; not routine clinical</td>
+      </tr>
+      <tr>
+        <td>10. Timeline markers</td>
+        <td>Marker ingestion protocols, VOC analysis, timed sampling</td>
+        <td>Research only</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Collaboration Framework</h2>
+
+  <p>The Cytotrophics program is structured as an open, cooperative research effort. We do not gatekeep the framework, the protocols, or the evidence base. The goal is the fastest possible replacement of bomb calorimetry with an adequate measurement system — proprietary gatekeeping is incompatible with that goal.</p>
+
+  <h3>For Clinicians</h3>
+  <p>The PT framework can be applied within existing clinical workflows using currently available testing. A minimum viable phenotype characterization can be assembled from: salivary amylase (research), fecal elastase (clinically available), gut microbiome sequencing (commercially available), basic lipid panel with apoE genotyping, fasting insulin and HOMA-IR, and fecal calprotectin. This is not a complete PT characterization, but it is a beginning that is available now.</p>
+
+  <h3>For Laboratory Partners</h3>
+  <p>We are seeking laboratory partners for the Excreta Diagnostics Phase 1 wastewater surveillance proof-of-concept. Requirements: capacity for Layer 1–6 analysis on composite wastewater samples, willingness to operate under open-data protocols, geographic diversity. If your laboratory has relevant capabilities, the contact mechanism is below.</p>
+
+  <h3>For Wastewater Treatment Facilities</h3>
+  <p>The Phase 1 deployment requires partnerships with 20 facilities across diverse geographies. We provide: standardized sampling protocols, shipping and preservation guidance, all analytical costs, and the full dataset from your facility's service area. You provide: access to composite samples at agreed sampling frequency and facility geographic and operational metadata. No individual data is involved at any stage.</p>
+
+  <h3>For Researchers</h3>
+  <p>The Cytotrophics framework, PT system, and Excreta Diagnostics layer specifications are available for use and extension under open research terms. We ask for attribution and that any refinements or extensions be shared back to the common pool. The enemy is the dead tree. We are not competing with each other.</p>
+
+  <h2>Contact and Collaboration</h2>
+
+  <p>This work is in active development. The framework is specified. The protocols are drafts subject to refinement. The evidence base is real and citable. What we need is engagement from people who can contribute to any part of the work: laboratory capacity, clinical implementation, wastewater facility partnerships, statistical methodology, regulatory navigation, or simply serious engagement with the ideas.</p>
+
+  <p><strong>Primary contact:</strong> <a href="mailto:research@cytotrophics.com">research@cytotrophics.com</a> &middot; BonAcqui LLC</p>
+
+  <div style="margin-top:3rem; padding-top:2rem; border-top:1px solid var(--rule); display:flex; gap:1rem; flex-wrap:wrap">
+    <a href="cytotrophics.html" class="btn btn-primary">The Cytotrophics framework</a>
+    <a href="excreta.html" class="btn btn-secondary">Excreta Diagnostics</a>
+    <a href="pyrolysis.html" class="btn btn-secondary">The case against bomb calorimetry</a>
+  </div>
+
+</article>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <h4>Projects</h4>
+      <a href="pyrolysis.html">Pyrolysis</a>
+      <a href="cytotrophics.html">Cytotrophics Framework</a>
+      <a href="excreta.html">Excreta Diagnostics</a>
+      <a href="becs.html">BECS</a>
+      <a href="axiomatic-annihilation.html">Axiomatic Annihilation</a>
+    </div>
+    <div>
+      <h4>Documentation</h4>
+      <a href="research.html">Research Track</a>
+      <a href="research.html#evidence">Evidence Base</a>
+      <a href="research.html#phenotyping">Phenotyping Protocols</a>
+      <a href="research.html#excreta">Excreta Analysis Layers</a>
+    </div>
+    <div>
+      <h4>About</h4>
+      <a href="about.html">About This Project</a>
+      <a href="about.html#axiomatic">Axiomatic Annihilation</a>
+      <a href="about.html#contact">Contact</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>Cytotrophics &middot; A BonAcqui LLC research initiative &middot; 2026</span>
+    <span>Truth is the only permanent anchor.</span>
+  </div>
+</footer>
+
+
+<!-- AI Chat Widget -->
+<style>
+#ai-chat-btn{position:fixed;bottom:24px;right:24px;width:52px;height:52px;border-radius:50%;background:#1a1a2e;color:#fff;border:none;font-size:22px;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,0.3);z-index:9999;display:flex;align-items:center;justify-content:center;transition:transform 0.2s}
+#ai-chat-btn:hover{transform:scale(1.1)}
+#ai-chat-panel{position:fixed;bottom:88px;right:24px;width:340px;max-width:calc(100vw - 48px);background:#fff;border-radius:16px;box-shadow:0 8px 32px rgba(0,0,0,0.18);z-index:9999;display:none;flex-direction:column;overflow:hidden;font-family:system-ui,sans-serif}
+#ai-chat-panel.open{display:flex}
+#ai-chat-header{background:#1a1a2e;color:#fff;padding:14px 16px;font-weight:600;font-size:14px;display:flex;justify-content:space-between;align-items:center}
+#ai-chat-close{background:none;border:none;color:#fff;font-size:18px;cursor:pointer;padding:0;line-height:1}
+#ai-chat-messages{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;min-height:200px;max-height:320px}
+.ai-msg{padding:9px 13px;border-radius:12px;font-size:13.5px;line-height:1.5;max-width:90%}
+.ai-msg.user{background:#1a1a2e;color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.ai-msg.bot{background:#f1f1f1;color:#222;align-self:flex-start;border-bottom-left-radius:4px}
+.ai-msg.thinking{color:#888;font-style:italic}
+#ai-chat-form{display:flex;border-top:1px solid #eee;padding:10px}
+#ai-chat-input{flex:1;border:1px solid #ddd;border-radius:8px;padding:8px 12px;font-size:13px;outline:none;resize:none}
+#ai-chat-send{background:#1a1a2e;color:#fff;border:none;border-radius:8px;padding:8px 14px;margin-left:8px;cursor:pointer;font-size:13px;white-space:nowrap}
+#ai-chat-send:disabled{opacity:0.5;cursor:not-allowed}
+</style>
+<button id="ai-chat-btn" aria-label="Ask AI about this site" title="Ask me anything">💬</button>
+<div id="ai-chat-panel" role="dialog" aria-label="AI Assistant">
+  <div id="ai-chat-header">
+    <span>Ask about this site</span>
+    <button id="ai-chat-close" aria-label="Close chat">✕</button>
+  </div>
+  <div id="ai-chat-messages">
+    <div class="ai-msg bot">Hi! I can answer questions about this site and what it covers. What would you like to know?</div>
+  </div>
+  <form id="ai-chat-form" autocomplete="off">
+    <input id="ai-chat-input" placeholder="Ask anything…" maxlength="300" required />
+    <button id="ai-chat-send" type="submit">Send</button>
+  </form>
+</div>
+<script>
+(function(){
+  const btn=document.getElementById('ai-chat-btn');
+  const panel=document.getElementById('ai-chat-panel');
+  const closeBtn=document.getElementById('ai-chat-close');
+  const form=document.getElementById('ai-chat-form');
+  const input=document.getElementById('ai-chat-input');
+  const send=document.getElementById('ai-chat-send');
+  const msgs=document.getElementById('ai-chat-messages');
+  const history=[];
+
+  btn.addEventListener('click',()=>{panel.classList.toggle('open');if(panel.classList.contains('open'))input.focus();});
+  closeBtn.addEventListener('click',()=>panel.classList.remove('open'));
+
+  function addMsg(text,role){
+    const d=document.createElement('div');
+    d.className='ai-msg '+role;
+    d.textContent=text;
+    msgs.appendChild(d);
+    msgs.scrollTop=msgs.scrollHeight;
+    return d;
+  }
+
+  form.addEventListener('submit',async(e)=>{
+    e.preventDefault();
+    const q=input.value.trim();
+    if(!q)return;
+    input.value='';
+    send.disabled=true;
+    addMsg(q,'user');
+    history.push({role:'user',content:q});
+    const thinking=addMsg('Thinking…','bot thinking');
+    try{
+      const res=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:history})});
+      const data=await res.json();
+      const reply=data.reply||data.error||'Sorry, something went wrong.';
+      thinking.textContent=reply;
+      thinking.classList.remove('thinking');
+      history.push({role:'assistant',content:reply});
+    }catch(err){
+      thinking.textContent='Connection error. Please try again.';
+      thinking.classList.remove('thinking');
+    }
+    send.disabled=false;
+    input.focus();
+  });
+})();
+</script>
+<!-- End AI Chat Widget -->
+</body>
+</html>
+
+

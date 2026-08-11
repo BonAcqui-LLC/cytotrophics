@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Milk Signal Architecture — Cytotrophics</title>
+  <meta name="description" content="Human milk is not merely food. It is a structured biological output — a time-varying signal medium through which maternal state is transmitted into infant development.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <style>
+    .signal-table { width: 100%; border-collapse: collapse; margin: 2rem 0; font-size: 0.82rem; line-height: 1.55; }
+    .signal-table th { background: var(--blue-bg); color: var(--blue); font-family: system-ui, Arial, sans-serif; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.07em; padding: 0.6rem 0.8rem; text-align: left; border-bottom: 2px solid var(--rule-strong); }
+    .signal-table td { padding: 0.65rem 0.8rem; border-bottom: 1px solid var(--rule); vertical-align: top; color: var(--fg); }
+    .signal-table tr:hover td { background: var(--blue-bg); }
+    .signal-table td:first-child { font-weight: 600; white-space: nowrap; color: var(--blue); }
+    .tier { display: inline-block; font-family: system-ui, Arial, sans-serif; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 2px 7px; border-radius: 3px; }
+    .tier-1 { background: var(--green-bg); color: var(--green); }
+    .tier-2 { background: var(--blue-bg); color: var(--blue); }
+    .tier-3 { background: #FFF7ED; color: #92400E; }
+    .tier-4 { background: var(--red-bg); color: var(--red); }
+    .chain-block { border-left: 3px solid var(--blue); padding: 1rem 1.4rem; margin: 1.5rem 0; background: var(--blue-bg); border-radius: 0 4px 4px 0; }
+    .chain-block h4 { font-family: system-ui, Arial, sans-serif; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--blue); margin-bottom: 0.5rem; }
+    .chain-block .chain-arrow { color: var(--muted); font-size: 0.9rem; margin: 0.3rem 0; }
+    .chain-block .falsifier { margin-top: 0.7rem; font-size: 0.88rem; color: var(--muted); font-style: italic; }
+    .hypothesis { border: 1px solid var(--rule-strong); border-left: 3px solid var(--red); padding: 1.2rem 1.4rem; margin: 1.5rem 0; border-radius: 0 4px 4px 0; }
+    .hypothesis h4 { font-family: system-ui, Arial, sans-serif; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--red); margin-bottom: 0.5rem; }
+    .hypothesis .falsifier { margin-top: 0.6rem; font-size: 0.88rem; color: var(--muted); font-style: italic; }
+    .public-thesis { background: var(--fg); color: #fff; padding: 2.5rem; border-radius: 4px; margin: 2.5rem 0; font-size: 1.05rem; line-height: 1.75; }
+    .public-thesis em { color: #93C5FD; font-style: normal; }
+    .objection { padding: 1rem 1.4rem; border-bottom: 1px solid var(--rule); }
+    .objection strong { font-family: system-ui, Arial, sans-serif; font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; display: block; margin-bottom: 0.3rem; }
+    .tag-milk { background: #F0FDF4; color: #166534; font-family: system-ui, Arial, sans-serif; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 2px 8px; border-radius: 3px; }
+  </style>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+
+<nav>
+  <div class="nav-inner">
+    <a class="site-name" href="index.html">Cytotrophics<span>.</span></a>
+    <a href="pyrolysis.html">Pyrolysis</a>
+    <a href="cytotrophics.html">Framework</a>
+    <a href="excreta.html">Excreta Diagnostics</a>
+    <a href="becs.html">BECS</a>
+    <a href="milk-signal.html" class="active">Milk Signal</a>
+    <a href="axiomatic-annihilation.html">Axiomatic Annihilation</a>
+    <a href="research.html">Research</a>
+    <a href="missing-transfer.html">The Missing Transfer</a>
+    <a href="expressions.html">Expressions</a>
+  </div>
+</nav>
+
+<main id="content">
+
+<div class="hero">
+  <p class="eyebrow">Milk Signal Architecture · v0.1</p>
+  <h1>Milk is not food.<br/><em>It is a message.</em></h1>
+  <p class="lead">Human milk is an evolved mammalian output — a time-varying biological signal medium through which maternal immune history, circadian state, microbial ecology, and developmental instruction are transmitted into the infant. The question is no longer <em>what nutrients are in milk?</em> The question is <em>what signals does milk carry, who receives them, and what outputs prove the message was understood?</em></p>
+  <div class="hero-cta">
+    <a href="#atlas" class="btn btn-primary">Signal Atlas</a>
+    <a href="#chains" class="btn btn-secondary">Mechanism Chains</a>
+  </div>
+</div>
+
+<!-- Public Thesis -->
+<section>
+  <div class="container">
+    <div class="public-thesis">
+      Human milk is not merely food. It is an evolved biological output through which a mother exports immune history, microbial ecology, circadian timing, metabolic state, environmental exposure, and developmental instruction into the infant. The infant does not merely digest milk — the infant <em>reads</em> it through gut, immune, neural, endocrine, microbial, and relational receivers. We propose Milk Signal Architecture: a framework for studying milk as a structured communication medium whose effects must be measured through outputs such as stool metabolomics, microbiome assembly, sleep architecture, HRV, immune behavior, growth, infection patterns, and later signal-fidelity markers.
+    </div>
+  </div>
+</section>
+
+<!-- Central Thesis -->
+<section class="alt">
+  <div class="container-wide">
+    <p class="section-label">Central Thesis</p>
+    <h2 style="max-width:680px">Milk is a mammalian biological output that carries structured signal from one organism into another organism's developing communication architecture.</h2>
+    <div class="stats" style="margin-top:2rem">
+      <div class="stat">
+        <div class="stat-number">13</div>
+        <div class="stat-label">Distinct signal layers identified in the Milk Signal Atlas</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">83</div>
+        <div class="stat-label">Human milk components with documented circadian variation</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">6</div>
+        <div class="stat-label">Bold falsifiable hypotheses in the research program</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">4</div>
+        <div class="stat-label">Evidence tiers — from established composition to systems hypothesis</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ExoPulse Translation -->
+<section>
+  <div class="container">
+    <p class="section-label">The ExoPulse Translation</p>
+    <h2>Two questions. One turn.</h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:1.5rem;">
+      <div style="background:var(--red-bg);border:1px solid #FCA5A5;padding:1.5rem;border-radius:4px;">
+        <p style="font-family:system-ui,Arial,sans-serif;font-size:0.72rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--red);margin-bottom:0.5rem;">Conventional Nutrition Asks</p>
+        <p style="font-size:1.1rem;line-height:1.5;color:var(--fg);">"What did the infant consume?"</p>
+      </div>
+      <div style="background:var(--green-bg);border:1px solid #86EFAC;padding:1.5rem;border-radius:4px;">
+        <p style="font-family:system-ui,Arial,sans-serif;font-size:0.72rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--green);margin-bottom:0.5rem;">ExoPulse Asks</p>
+        <p style="font-size:1.1rem;line-height:1.5;color:var(--fg);">"Which signal was emitted, which receiver processed it, which output changed, and what upstream maternal state or downstream infant state does that reveal?"</p>
+      </div>
+    </div>
+    <p style="margin-top:1.5rem;color:var(--muted);">ExoPulse law: A system is not understood until its outputs are measured, traced backward, and allowed to falsify its inputs. Milk itself is an output — an externalized biological product of maternal physiology. The infant's measurable responses are the audit trail of reception.</p>
+  </div>
+</section>
+
+<!-- Why Under-Realized -->
+<section class="alt">
+  <div class="container">
+    <p class="section-label">The Gap</p>
+    <h2>Milk is heavily studied. Milk as integrated signal architecture is not.</h2>
+    <p style="margin-top:1rem;color:var(--muted);">The pieces exist in separate rooms. Neonatology studies feeding outcomes. Nutrition studies macronutrients and growth. Immunology studies sIgA, lactoferrin, cytokines, and immune disease. Microbiome science studies HMOs. Chronobiology studies melatonin, cortisol, and time-of-day variation. Neuroscience studies DHA, ARA, MFGM, and development. But the integrated claim is rarely made plainly:</p>
+    <blockquote style="border-left:3px solid var(--red);padding-left:1.4rem;margin:1.5rem 0;font-size:1.1rem;font-style:italic;color:var(--fg);">Milk is a time-varying maternal-to-infant biological message, and infant outputs are the audit trail of reception.</blockquote>
+    <p style="color:var(--muted);">That is the under-realized frame.</p>
+  </div>
+</section>
+
+<!-- Evidence Tiers -->
+<section>
+  <div class="container">
+    <p class="section-label">Evidence Posture</p>
+    <h2>Four tiers. No overclaim.</h2>
+    <div style="margin-top:1.5rem;border:1px solid var(--rule);border-radius:4px;overflow:hidden;">
+      <div style="padding:1rem 1.4rem;border-bottom:1px solid var(--rule);display:flex;gap:1rem;align-items:baseline;">
+        <span class="tier tier-1">Tier 1</span>
+        <div><strong>Established Composition.</strong> <span style="color:var(--muted);">Human milk contains macronutrients and many bioactive components including HMOs, immune factors, hormones, growth factors, lipids, extracellular vesicles, RNAs, microbes, and cells. Composition varies over lactation and across the day.</span></div>
+      </div>
+      <div style="padding:1rem 1.4rem;border-bottom:1px solid var(--rule);display:flex;gap:1rem;align-items:baseline;">
+        <span class="tier tier-2">Tier 2</span>
+        <div><strong>Mechanistic Plausibility.</strong> <span style="color:var(--muted);">Many milk components have identified receivers and plausible mechanisms: HMOs feed specific microbes, sIgA acts at mucosal surfaces, lactoferrin binds iron, MFGM provides complex structural lipids, circadian hormones vary by time, and milk EVs carry regulatory cargo.</span></div>
+      </div>
+      <div style="padding:1rem 1.4rem;border-bottom:1px solid var(--rule);display:flex;gap:1rem;align-items:baseline;">
+        <span class="tier tier-3">Tier 3</span>
+        <div><strong>Output Association.</strong> <span style="color:var(--muted);">Breastfeeding and human milk exposure are associated with reduced risk for several infant and child outcomes, but evidence is often observational, confounded, and heterogeneous.</span></div>
+      </div>
+      <div style="padding:1rem 1.4rem;display:flex;gap:1rem;align-items:baseline;">
+        <span class="tier tier-4">Tier 4</span>
+        <div><strong>Systems Hypothesis.</strong> <span style="color:var(--muted);">Milk is proposed as an integrated signal architecture that helps configure early communication fidelity. This is a research program, not settled fact.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Signal Atlas -->
+<section class="alt" id="atlas">
+  <div class="container-wide">
+    <p class="section-label">The Milk Signal Atlas · v0.1</p>
+    <h2>A starting map. Each row is a research module.</h2>
+    <p style="margin-top:0.5rem;color:var(--muted);margin-bottom:1.5rem;">Each signal layer names its carrier, upstream maternal state, infant receiver, output audit trail, evidence posture, and falsifier. Anything that does not name a falsifier is metaphor.</p>
+    <div style="overflow-x:auto;">
+    <table class="signal-table">
+      <thead>
+        <tr>
+          <th>Signal Layer</th>
+          <th>Examples</th>
+          <th>Upstream State Encoded</th>
+          <th>Receiver</th>
+          <th>Output Audit Trail</th>
+          <th>Evidence</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Glycan layer</td>
+          <td>HMOs, glycoproteins, sialylated glycans</td>
+          <td>Maternal genetics, lactation stage, diet, ecology</td>
+          <td>Gut microbes, epithelium, immune receptors</td>
+          <td>Bifidobacterium dominance, SCFAs, stool pH, infection patterns</td>
+          <td><span class="tier tier-1">Strong</span></td>
+        </tr>
+        <tr>
+          <td>Mucosal immune layer</td>
+          <td>sIgA, IgG, IgM</td>
+          <td>Maternal immune history and antigen exposure</td>
+          <td>Infant mucosa, microbes, immune cells</td>
+          <td>Reduced GI/respiratory infections, antigen tolerance markers</td>
+          <td><span class="tier tier-1">Strong</span></td>
+        </tr>
+        <tr>
+          <td>Antimicrobial / iron layer</td>
+          <td>Lactoferrin, lysozyme, antimicrobial peptides</td>
+          <td>Maternal immune and iron context</td>
+          <td>Pathogens, gut epithelium, immune cells</td>
+          <td>Pathogen load, stool inflammation, infection severity</td>
+          <td><span class="tier tier-2">Strong–Moderate</span></td>
+        </tr>
+        <tr>
+          <td>Immune-development layer</td>
+          <td>Osteopontin, cytokines, chemokines, growth factors</td>
+          <td>Maternal inflammation, lactation stage, immune state</td>
+          <td>T cells, monocytes, epithelium</td>
+          <td>Lymphocyte subsets, vaccine response, allergy markers</td>
+          <td><span class="tier tier-2">Moderate</span></td>
+        </tr>
+        <tr>
+          <td>Membrane / lipid architecture</td>
+          <td>MFGM, phospholipids, sphingolipids, cholesterol</td>
+          <td>Maternal lipid metabolism, diet, lactation stage</td>
+          <td>Gut, brain, immune cells</td>
+          <td>Cognition, executive function, gut barrier, infection</td>
+          <td><span class="tier tier-2">Moderate</span></td>
+        </tr>
+        <tr>
+          <td>Neural lipid layer</td>
+          <td>DHA, ARA, gangliosides, sialic acid</td>
+          <td>Maternal diet and lipid stores</td>
+          <td>Retina, neurons, myelin, synapses</td>
+          <td>Visual acuity, cognitive measures, myelination proxies</td>
+          <td><span class="tier tier-2">Moderate–Strong</span></td>
+        </tr>
+        <tr>
+          <td>Endocrine / circadian layer</td>
+          <td>Melatonin, cortisol, cortisone, leptin, ghrelin, insulin</td>
+          <td>Maternal circadian phase, stress, metabolism</td>
+          <td>Infant clocks, gut, endocrine and autonomic systems</td>
+          <td>Sleep consolidation, HRV rhythm, feeding rhythm</td>
+          <td><span class="tier tier-2">Moderate</span></td>
+        </tr>
+        <tr>
+          <td>EV / RNA layer</td>
+          <td>Exosomes, microRNAs, lncRNAs, circRNAs, proteins, lipids</td>
+          <td>Maternal cellular state, inflammation, metabolism</td>
+          <td>Gut epithelium, immune cells, possibly systemic tissues</td>
+          <td>Gene expression, barrier markers, immune tone</td>
+          <td><span class="tier tier-3">Emerging</span></td>
+        </tr>
+        <tr>
+          <td>Cellular layer</td>
+          <td>Leukocytes, stem-like cells, microchimeric cells</td>
+          <td>Maternal immune and cellular state</td>
+          <td>Infant gut and immune interface</td>
+          <td>Immune education, possible engraftment or local signaling</td>
+          <td><span class="tier tier-4">Speculative–Emerging</span></td>
+        </tr>
+        <tr>
+          <td>Microbial layer</td>
+          <td>Live microbes, microbial DNA, bacterial metabolites</td>
+          <td>Maternal skin, gut, mammary ecology, environment</td>
+          <td>Infant gut, immune sampling systems</td>
+          <td>Colonization patterns, immune tolerance, infection risk</td>
+          <td><span class="tier tier-2">Moderate</span></td>
+        </tr>
+        <tr>
+          <td>Sensory / flavor layer</td>
+          <td>Aroma compounds, food-derived flavors, bitter/sweet/savory cues</td>
+          <td>Maternal diet and culture</td>
+          <td>Infant taste, smell, reward, later food preference</td>
+          <td>Weaning acceptance, food preference, feeding behavior</td>
+          <td><span class="tier tier-3">Plausible</span></td>
+        </tr>
+        <tr>
+          <td>Relational delivery layer</td>
+          <td>Touch, warmth, smell, eye contact, timing, voice, feeding rhythm</td>
+          <td>Maternal regulation and social environment</td>
+          <td>Autonomic system, stress system, attachment circuitry</td>
+          <td>HRV, cortisol reactivity, sleep, stress recovery</td>
+          <td><span class="tier tier-1">Strong (caregiving biology)</span></td>
+        </tr>
+        <tr>
+          <td>Unintended signal layer</td>
+          <td>PFAS, heavy metals, medications, alcohol, nicotine, endocrine disruptors</td>
+          <td>Environmental exposure, medication, behavior</td>
+          <td>Infant detox, immune, endocrine, neural systems</td>
+          <td>Toxicant load, inflammation, development markers</td>
+          <td><span class="tier tier-1">Established as exposure route</span></td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+</section>
+
+<!-- Mechanism Chains -->
+<section id="chains">
+  <div class="container">
+    <p class="section-label">Mechanism Chains</p>
+    <h2>Six strongest chains. Each names a falsifier.</h2>
+
+    <div class="chain-block">
+      <h4>7.1 — HMO Address Code Chain</h4>
+      <p>Maternal genotype and lactation stage</p>
+      <p class="chain-arrow">→ HMO profile</p>
+      <p class="chain-arrow">→ specific microbial guild selection</p>
+      <p class="chain-arrow">→ SCFA production and low stool pH</p>
+      <p class="chain-arrow">→ gut barrier strengthening and pathogen exclusion</p>
+      <p class="chain-arrow">→ lower inflammation and infection risk → immune tolerance</p>
+      <p style="margin-top:0.8rem;color:var(--muted);font-size:0.9rem;">HMOs are not primarily calories for the infant. They are ecological feedstock and address codes for microbes — one of the cleanest examples of milk as signal instead of simple nutrition.</p>
+      <p class="falsifier">Falsifier: Generic prebiotics match native HMO outputs under controlled conditions.</p>
+    </div>
+
+    <div class="chain-block">
+      <h4>7.2 — Immune Treaty Chain</h4>
+      <p>Maternal immune history</p>
+      <p class="chain-arrow">→ sIgA, lactoferrin, cytokines, osteopontin, EV-RNA</p>
+      <p class="chain-arrow">→ infant mucosal immune education</p>
+      <p class="chain-arrow">→ distinction between self, commensal, food, and pathogen</p>
+      <p class="chain-arrow">→ lower inappropriate inflammation and better pathogen response</p>
+      <p style="margin-top:0.8rem;color:var(--muted);font-size:0.9rem;">The infant immune system is not merely defended by milk. It may be <em>negotiated into competence.</em></p>
+      <p class="falsifier">Falsifier: Ig-depleted otherwise matched milk produces equivalent immune outputs.</p>
+    </div>
+
+    <div class="chain-block" style="border-left-color:var(--red);">
+      <h4>7.3 — Circadian Firmware Chain</h4>
+      <p>Maternal circadian state</p>
+      <p class="chain-arrow">→ time-varying melatonin, cortisol, tryptophan, fats, iron</p>
+      <p class="chain-arrow">→ infant clocks and feeding rhythms</p>
+      <p class="chain-arrow">→ sleep consolidation, HRV rhythm, feeding regularity, metabolic timing</p>
+      <p style="margin-top:0.8rem;color:var(--muted);font-size:0.9rem;"><strong>Most ruckus-ready.</strong> If milk composition varies by time of day, expressed milk fed at the wrong time may be a signal mismatch. This is testable and potentially disruptive — it changes how hospitals and parents think about pumped milk handling.</p>
+      <p class="falsifier">Falsifier: Time-mismatched expressed milk produces no measurable difference in sleep, HRV, or cortisol rhythm.</p>
+    </div>
+
+    <div class="chain-block">
+      <h4>7.4 — Neural Substrate Chain</h4>
+      <p>Maternal lipid state</p>
+      <p class="chain-arrow">→ DHA, ARA, MFGM, gangliosides, sialic acid</p>
+      <p class="chain-arrow">→ neural membranes, myelin, synapses, retina</p>
+      <p class="chain-arrow">→ signal conduction, plasticity, visual and cognitive outcomes</p>
+      <p class="falsifier">Falsifier: Equivalent non-milk sources fully reproduce outcomes.</p>
+    </div>
+
+    <div class="chain-block">
+      <h4>7.5 — Relational-Autonomic Chain</h4>
+      <p>Direct breastfeeding context</p>
+      <p class="chain-arrow">→ touch, warmth, scent, rhythm, maternal voice, satiety, safety</p>
+      <p class="chain-arrow">→ vagal tone and stress-axis calibration</p>
+      <p class="chain-arrow">→ sleep, HRV, cortisol reactivity, attachment/security outputs</p>
+      <p style="margin-top:0.8rem;color:var(--muted);font-size:0.9rem;">Milk chemistry does not arrive in a vacuum. The delivery channel is also part of the signal.</p>
+      <p class="falsifier">Falsifier: Bottle-fed expressed milk plus matched contact equals direct breastfeeding outputs.</p>
+    </div>
+
+    <div class="chain-block">
+      <h4>7.6 — Fermented Dairy as Adult Signal Recompiler</h4>
+      <p>Mammalian milk → microbial fermentation</p>
+      <p class="chain-arrow">→ peptides, altered proteins, live microbes, metabolites, reduced lactose</p>
+      <p class="chain-arrow">→ adult gut and immune response</p>
+      <p class="chain-arrow">→ cardiometabolic and inflammatory outputs</p>
+      <p style="margin-top:0.8rem;color:var(--muted);font-size:0.9rem;">Adult cow's milk may be less interesting as human developmental signal and more interesting after microbial transformation. Fermentation may convert mammalian output into an adult-relevant microbial signal package.</p>
+      <p class="falsifier">Falsifier: Fermented and non-fermented dairy produce the same outputs in controlled trials.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Hypotheses -->
+<section class="alt">
+  <div class="container">
+    <p class="section-label">Bold Hypotheses</p>
+    <h2>Six falsifiable claims. Each names an output. Each can be wrong in public.</h2>
+
+    <div class="hypothesis">
+      <h4>H1 — Human Milk as Immune Grammar Transfer</h4>
+      <p>sIgA, osteopontin, cytokines, lactoferrin, microbial DNA, and EV/RNA help teach the infant immune system how to distinguish self, food, commensal, and threat.</p>
+      <p class="falsifier">Falsifier: Removing or varying these layers while holding nutrition constant produces no immune output differences.</p>
+    </div>
+
+    <div class="hypothesis">
+      <h4>H2 — HMOs as Microbial Address Codes</h4>
+      <p>HMO structural diversity selectively feeds and organizes microbial guilds, functioning as ecological address codes rather than generic fiber.</p>
+      <p class="falsifier">Falsifier: Generic prebiotics produce indistinguishable outputs from native HMO structures.</p>
+    </div>
+
+    <div class="hypothesis" style="border-left-color:var(--red);">
+      <h4>H3 — Milk Circadian Timing as Early Clock Input</h4>
+      <p>Time-varying melatonin, cortisol, tryptophan, fats, and other components act as phase-coded signals. <strong>Expressed milk fed at the wrong time of day may scramble a biological timing signal.</strong></p>
+      <p class="falsifier">Falsifier: Time-mismatched expressed milk produces no measurable difference in sleep, HRV, or circadian markers.</p>
+    </div>
+
+    <div class="hypothesis">
+      <h4>H4 — Milk as Maternal Environment Compression</h4>
+      <p>Milk compresses maternal diet, stress, infection, ecology, toxicant exposure, and circadian state into a lower-dimensional biological signal package readable by the infant.</p>
+      <p class="falsifier">Falsifier: Milk composition does not meaningfully encode maternal state or predict infant outputs after controls.</p>
+    </div>
+
+    <div class="hypothesis">
+      <h4>H5 — Fermented Dairy as Adult Signal Recompiler</h4>
+      <p>Microbial fermentation transforms mammalian milk into peptides, metabolites, live microbial exposures, and reduced-lactose products that better match adult gut ecology than unfermented dairy.</p>
+      <p class="falsifier">Falsifier: Fermented and non-fermented dairy produce the same outputs in controlled trials.</p>
+    </div>
+
+    <div class="hypothesis">
+      <h4>H6 — Early Milk Quality as One Contributor to Later Signal Fidelity</h4>
+      <p>High-fidelity early milk and relational signals reduce early noise floors and tune gut-brain-immune communication, contributing modestly to later autonomic, cognitive, and immune flexibility.</p>
+      <p class="falsifier">Falsifier: Detailed early milk signal profiles have no association with later signal-fidelity metrics after robust controls.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Strongest Objections -->
+<section>
+  <div class="container">
+    <p class="section-label">Strongest Objections</p>
+    <h2>Named and answered.</h2>
+    <div style="margin-top:1.5rem;border:1px solid var(--rule);border-radius:4px;overflow:hidden;">
+      <div class="objection"><strong>This romanticizes milk.</strong> Valid risk. The antidote is not timidity — it is falsification. Separate calories from signal, chemistry from contact, breastfeeding from human milk, human milk from cow milk, and milk from lifestyle.</div>
+      <div class="objection"><strong>Breastfeeding studies are confounded.</strong> True. Maternal health, income, education, family stability, genetics, and caregiving all confound broad outcomes. This is why the program must move from exposure categories to component-resolved, output-resolved mechanisms.</div>
+      <div class="objection"><strong>Adult dairy is mostly nutrition.</strong> For plain processed cow milk, often yes. For fermented dairy, bioactive peptides, microbes, metabolites, and tolerance patterns make the adult signal story more interesting.</div>
+      <div class="objection"><strong>Species mismatch.</strong> Correct. Human milk is not cow milk. The entire framework depends on this distinction.</div>
+      <div class="objection"><strong>Later life dominates.</strong> Likely true for many outcomes. Milk sets priors; it does not write the whole program. Sleep, movement, stress, illness, trauma, diet, and social life continue to rewrite signal fidelity.</div>
+      <div class="objection" style="border:none;"><strong>"Signal" is too vague.</strong> Only if left vague. In this framework, a signal must name its carrier, its receiver, its mechanism, its output, and its falsifier. Anything less is metaphor.</div>
+    </div>
+  </div>
+</section>
+
+<!-- Research Program -->
+<section class="alt">
+  <div class="container">
+    <p class="section-label">Output-Diagnostic Research Program</p>
+    <h2>Six studies. Starting with the one that can cause discomfort.</h2>
+
+    <div style="margin-top:1.5rem;" class="cards">
+      <div class="card" style="border-top:3px solid var(--red);">
+        <span class="card-tag tag-red">Most Disruptive</span>
+        <h3>Circadian Milk Timing Pilot</h3>
+        <p>Does feeding expressed milk at the wrong circadian time alter infant sleep, HRV, feeding rhythm, or stress markers? Asks whether current storage and feeding practices may unintentionally scramble time-coded biological signals.</p>
+      </div>
+      <div class="card">
+        <span class="card-tag tag-blue">Foundational</span>
+        <h3>Milk Signal Atlas Project</h3>
+        <p>A living map connecting maternal state → milk signal layer → infant receiver → infant output → later signal-fidelity marker. Timestamped milk samples, maternal multiomics, infant stool, sleep, HRV, and infection outcomes.</p>
+      </div>
+      <div class="card">
+        <span class="card-tag tag-blue">Address Code</span>
+        <h3>HMO Address Code Study</h3>
+        <p>Do native HMO profiles act as microbial address codes beyond generic prebiotic function? Compare native HMO-supplemented formula vs. generic prebiotic vs. standard formula.</p>
+      </div>
+      <div class="card">
+        <span class="card-tag" style="background:var(--red-bg);color:var(--red);">Frontier</span>
+        <h3>EV / RNA Function Study</h3>
+        <p>Do milk extracellular vesicles produce measurable changes in infant gut or immune gene expression? Begin with organoids and animal models before any human intervention.</p>
+      </div>
+      <div class="card">
+        <span class="card-tag tag-blue">Adult Branch</span>
+        <h3>Adult Dairy Phenotype Lab</h3>
+        <p>Who thrives on dairy, who is strained by it, and which dairy forms produce which outputs? Genotype lactase persistence, measure microbiome, run crossovers. Replace universal dairy advice with phenotype mapping.</p>
+      </div>
+      <div class="card">
+        <span class="card-tag" style="background:var(--green-bg);color:var(--green);">Registry</span>
+        <h3>High-Dairy Case Registry</h3>
+        <p>What distinguishes stable long-term high-dairy phenotypes from strained or intolerant phenotypes? Intake, ancestry, genotype, activity, kidney function, calcium, inflammation, microbiome, and output mapping.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Closing Claim -->
+<section>
+  <div class="container">
+    <p class="section-label">Closing Claim</p>
+    <h2>Milk is not the answer to human health.<br/>Milk is a doorway.</h2>
+    <p style="margin-top:1rem;color:var(--muted);max-width:600px;">It shows that biological outputs can be messages, not waste; instructions, not residues; timing signals, not static substances; and system-state emissions, not isolated ingredients.</p>
+    <p style="margin-top:1rem;color:var(--muted);max-width:600px;">If Milk Signal Architecture can be made rigorous, it becomes a template for ExoPulse biology more broadly: sweat, breath, saliva, urine, stool, sebum, tears, voice, gait, sleep, and behavior.</p>
+    <p style="margin-top:1rem;color:var(--fg);max-width:600px;font-style:italic;font-size:1.05rem;">The broader claim is that living systems are constantly emitting their state, and modern science still throws away too many of the messages.</p>
+    <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;">
+      <a href="excreta.html" class="btn btn-primary">Excreta Diagnostics</a>
+      <a href="becs.html" class="btn btn-secondary">BECS Framework</a>
+      <a href="research.html" class="btn btn-secondary">Research Program</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer style="border-top:1px solid var(--rule);padding:2rem;text-align:center;color:var(--muted);font-family:system-ui,Arial,sans-serif;font-size:0.78rem;margin-top:4rem;">
+  Cytotrophics &middot; A BonAcqui LLC research initiative &middot; Milk Signal Architecture v0.1 &middot; Not medical advice &middot; Status: Provocation paper plus signal atlas &middot; 2026
+</footer>
+
+
+<!-- AI Chat Widget -->
+<style>
+#ai-chat-btn{position:fixed;bottom:24px;right:24px;width:52px;height:52px;border-radius:50%;background:#1a1a2e;color:#fff;border:none;font-size:22px;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,0.3);z-index:9999;display:flex;align-items:center;justify-content:center;transition:transform 0.2s}
+#ai-chat-btn:hover{transform:scale(1.1)}
+#ai-chat-panel{position:fixed;bottom:88px;right:24px;width:340px;max-width:calc(100vw - 48px);background:#fff;border-radius:16px;box-shadow:0 8px 32px rgba(0,0,0,0.18);z-index:9999;display:none;flex-direction:column;overflow:hidden;font-family:system-ui,sans-serif}
+#ai-chat-panel.open{display:flex}
+#ai-chat-header{background:#1a1a2e;color:#fff;padding:14px 16px;font-weight:600;font-size:14px;display:flex;justify-content:space-between;align-items:center}
+#ai-chat-close{background:none;border:none;color:#fff;font-size:18px;cursor:pointer;padding:0;line-height:1}
+#ai-chat-messages{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;min-height:200px;max-height:320px}
+.ai-msg{padding:9px 13px;border-radius:12px;font-size:13.5px;line-height:1.5;max-width:90%}
+.ai-msg.user{background:#1a1a2e;color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.ai-msg.bot{background:#f1f1f1;color:#222;align-self:flex-start;border-bottom-left-radius:4px}
+.ai-msg.thinking{color:#888;font-style:italic}
+#ai-chat-form{display:flex;border-top:1px solid #eee;padding:10px}
+#ai-chat-input{flex:1;border:1px solid #ddd;border-radius:8px;padding:8px 12px;font-size:13px;outline:none;resize:none}
+#ai-chat-send{background:#1a1a2e;color:#fff;border:none;border-radius:8px;padding:8px 14px;margin-left:8px;cursor:pointer;font-size:13px;white-space:nowrap}
+#ai-chat-send:disabled{opacity:0.5;cursor:not-allowed}
+</style>
+<button id="ai-chat-btn" aria-label="Ask AI about this site" title="Ask me anything">💬</button>
+<div id="ai-chat-panel" role="dialog" aria-label="AI Assistant">
+  <div id="ai-chat-header">
+    <span>Ask about this site</span>
+    <button id="ai-chat-close" aria-label="Close chat">✕</button>
+  </div>
+  <div id="ai-chat-messages">
+    <div class="ai-msg bot">Hi! I can answer questions about this site and what it covers. What would you like to know?</div>
+  </div>
+  <form id="ai-chat-form" autocomplete="off">
+    <input id="ai-chat-input" placeholder="Ask anything…" maxlength="300" required />
+    <button id="ai-chat-send" type="submit">Send</button>
+  </form>
+</div>
+<script>
+(function(){
+  const btn=document.getElementById('ai-chat-btn');
+  const panel=document.getElementById('ai-chat-panel');
+  const closeBtn=document.getElementById('ai-chat-close');
+  const form=document.getElementById('ai-chat-form');
+  const input=document.getElementById('ai-chat-input');
+  const send=document.getElementById('ai-chat-send');
+  const msgs=document.getElementById('ai-chat-messages');
+  const history=[];
+
+  btn.addEventListener('click',()=>{panel.classList.toggle('open');if(panel.classList.contains('open'))input.focus();});
+  closeBtn.addEventListener('click',()=>panel.classList.remove('open'));
+
+  function addMsg(text,role){
+    const d=document.createElement('div');
+    d.className='ai-msg '+role;
+    d.textContent=text;
+    msgs.appendChild(d);
+    msgs.scrollTop=msgs.scrollHeight;
+    return d;
+  }
+
+  form.addEventListener('submit',async(e)=>{
+    e.preventDefault();
+    const q=input.value.trim();
+    if(!q)return;
+    input.value='';
+    send.disabled=true;
+    addMsg(q,'user');
+    history.push({role:'user',content:q});
+    const thinking=addMsg('Thinking…','bot thinking');
+    try{
+      const res=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:history})});
+      const data=await res.json();
+      const reply=data.reply||data.error||'Sorry, something went wrong.';
+      thinking.textContent=reply;
+      thinking.classList.remove('thinking');
+      history.push({role:'assistant',content:reply});
+    }catch(err){
+      thinking.textContent='Connection error. Please try again.';
+      thinking.classList.remove('thinking');
+    }
+    send.disabled=false;
+    input.focus();
+  });
+})();
+</script>
+<!-- End AI Chat Widget -->
+</body>
+</html>
+
+

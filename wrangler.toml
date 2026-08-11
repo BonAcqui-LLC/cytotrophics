@@ -1,0 +1,15 @@
+name = "cytotrophics"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+account_id = "ae23bc612ecaa4ebbca2740eae4b5639"
+routes = [
+  { pattern = "cytotrophics.com/*", zone_name = "cytotrophics.com" },
+  { pattern = "www.cytotrophics.com/*", zone_name = "cytotrophics.com" }
+]
+
+[assets]
+directory = "public"
+binding = "ASSETS"
+
+[ai]
+binding = "AI"

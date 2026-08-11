@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Cytotrophics Favicon</title>
+  <desc id="desc">A stark circular cytotrophics mark combining a dead tree, cellular branching, and ember core.</desc>
+  <defs>
+    <radialGradient id="ember" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffb45c"/>
+      <stop offset="44%" stop-color="#d76a24"/>
+      <stop offset="100%" stop-color="#2a1208"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f2eee8"/>
+      <stop offset="0.48" stop-color="#c8beb2"/>
+      <stop offset="1" stop-color="#7c6a5a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background field -->
+  <circle cx="32" cy="32" r="30" fill="#090909"/>
+  <circle cx="32" cy="32" r="28" fill="none" stroke="url(#rim)" stroke-width="2.6"/>
+
+  <!-- ember core -->
+  <circle cx="32" cy="35" r="7.2" fill="url(#ember)"/>
+  <path d="M32 18 L36.4 32.2 L32 47 L27.6 32.2 Z" fill="#ff8a2a" opacity="0.9"/>
+  <path d="M32 24 L34.1 33.5 L32 43 L29.9 33.5 Z" fill="#fff1cf" opacity="0.85"/>
+
+  <!-- dead-tree / branching glyph -->
+  <g fill="none" stroke="#e7ded2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 50 C31.2 42.5 31.5 36 32 29 C32.5 23.5 31.8 18.8 30.5 14" stroke-width="3.2"/>
+    <path d="M32 30 C26.2 26.2 22.2 22.4 18.5 16.8" stroke-width="2.4"/>
+    <path d="M31.8 31.6 C25.4 31.3 20.2 29.7 14.5 26.2" stroke-width="2.2"/>
+    <path d="M31.8 34.4 C25.2 37.7 20.3 41 15.4 46.6" stroke-width="2.2"/>
+    <path d="M32.4 29.8 C38.1 25.5 42.5 21.1 46.5 15.5" stroke-width="2.4"/>
+    <path d="M32.2 32.4 C39.8 31.6 45.1 29.6 50.5 25.8" stroke-width="2.2"/>
+    <path d="M32.2 35.3 C39.5 39.6 44.4 43.7 49 49" stroke-width="2.2"/>
+  </g>
+
+  <!-- cellular nodes -->
+  <g fill="#090909" stroke="#d76a24" stroke-width="1.7">
+    <circle cx="18.5" cy="16.8" r="2.4"/>
+    <circle cx="14.5" cy="26.2" r="2.2"/>
+    <circle cx="15.4" cy="46.6" r="2.2"/>
+    <circle cx="46.5" cy="15.5" r="2.4"/>
+    <circle cx="50.5" cy="25.8" r="2.2"/>
+    <circle cx="49" cy="49" r="2.2"/>
+  </g>
+
+  <!-- subtle C containment cut -->
+  <path d="M45.8 12.7 A23.5 23.5 0 1 0 45.8 51.3" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.18"/>
+</svg>
