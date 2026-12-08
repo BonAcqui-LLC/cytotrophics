@@ -78,6 +78,12 @@ A measurable state change alone is not therapeutic success. Distinguish early di
 
 The first phase would be a scientifically justified investigation of state alteration associated with a candidate host-cessation distinction. The second is the conceptual question of whether an independently validated vulnerability becomes available. The proposal does not prescribe an intervention combination. Compare the general concept with existing therapeutic priming and sequential senescence-targeting literature. Require evidence that any eventual advantage is attributable to state alteration rather than additive nonspecific toxicity, and that healthy tissue is protected. A first-phase stress response may be protective rather than sensitizing.
 
+## 8a. Sensory deprivation / competing-signal isolation
+
+Founder clarification: “I would want to administer the solution/signals in sensory deprivation.”
+
+Preserve as a distinct hypothesis: background host-associated cues may compete with or condition the response to candidate cessation-associated distinctions. Investigate whether the informational context changes the observed response, rather than assuming reduced input improves selectivity. Sensory deprivation here is provisionally interpreted as experimental isolation of competing cues in an appropriate nonclinical model, not deprivation of a living host or withdrawal of essential physiological support. The founder's exact wording remains controlling for future clarification. Isolation itself can alter tumor state, select for stress tolerance, and change susceptibility; see [10]. Therefore distinguish contextual effects, direct injury, stress adaptation and the candidate signal's association with response. No administration procedure, deprivation parameters, mixture or therapeutic sequence is specified. Initial work remains literature and existing datasets only; institutional review is required for any later experimental work.
+
 ## 9. Falsification and governance
 
 Reject or narrow the central claim if there is no reproducible differential after confounder control, if healthy tissues respond similarly or worse, if the response is explained by generic injury, or if proposed priming increases malignant continuation. Do not rescue the hypothesis by renaming every response as evidence of sensing. Principle of Non-Exemption applies to CF and Cytotrophics equally. Report adverse findings, failed hypotheses, residue and competing mechanisms. Preserve privacy and consent for donated human tissue and data. No identifiable donor information in the public repository.
@@ -93,6 +99,8 @@ Reject or narrow the central claim if there is no reproducible differential afte
 7. Anakoinosis: Correcting Aberrant Homeostasis of Cancer Tissue—Going Beyond Apoptosis Induction (2019). https://pmc.ncbi.nlm.nih.gov/articles/PMC6934003/
 8. Hijacking homeostasis: Regulation of the tumor microenvironment by apoptosis (2023). https://pubmed.ncbi.nlm.nih.gov/37553811/
 9. Mitochondrial priming and response to BH3 mimetics in “one-two punch” senogenic-senolytic strategies (2025). https://pmc.ncbi.nlm.nih.gov/articles/PMC11889205/
+
+10. Tumor-initiating cells establish a niche to overcome isolation stress (2024). https://pubmed.ncbi.nlm.nih.gov/37640611/
 
 ## 11. CF continuity
 
